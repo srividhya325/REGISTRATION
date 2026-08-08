@@ -1,0 +1,6 @@
+Course,Prerequisite,Min_CGPA
+Data Structures,Programming Fundamentals,6.0
+Database Management Systems,Programming Fundamentals,6.0
+Machine Learning,Data Structures,7.0
+Artificial Intelligence,Data Structures,7.0
+Cloud Computing,Database Management Systems,6.5
